@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HPS — Hail Professional Solutions | Large-Scale Hail Damage Management</title>
+  <meta name="description" content="From assessment to full repair, HPS deploys teams, infrastructure and technology worldwide within 24–72h. 400'000+ vehicles repaired. Swiss-based.">
+
+  <!-- Preconnect fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body data-page="home">
+
+  <!-- PAGE TRANSITION -->
+  <div class="page-transition"></div>
+
+  <!-- ========================================
+       HEADER
+       ======================================== -->
+  <header class="header" id="header">
+    <nav class="nav">
+      <!-- Logo -->
+      <a href="index.html" class="nav__logo" aria-label="HPS — Home">
+        <img src="HPS-logo-blanc-transparent.png" alt="HPS — Hail Professional Solutions" width="120" height="36">
+      </a>
+
+      <!-- Nav links -->
+      <ul class="nav__links" role="list">
+        <li><a href="solutions.html" class="nav__link" data-i18n="nav.solutions">Solutions</a></li>
+        <li><a href="technologie.html" class="nav__link" data-i18n="nav.technology">Technology</a></li>
+        <li><a href="about.html" class="nav__link" data-i18n="nav.about">About</a></li>
+        <li><a href="contact.html" class="nav__link" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <!-- Actions -->
+      <div class="nav__actions">
+        <!-- Language selector -->
+        <div class="nav__lang">
+          <button class="nav__lang-btn active">EN</button>
+          <button class="nav__lang-btn">FR</button>
+          <button class="nav__lang-btn">DE</button>
+        </div>
+        <!-- CTA -->
+        <a href="contact.html" class="btn btn--primary">
+          <span data-i18n="nav.cta">Request Intervention</span> <span class="btn__arrow">→</span>
+        </a>
+      </div>
+
+      <!-- Hamburger (mobile) -->
+      <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav__mobile" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <a href="solutions.html" class="nav__mobile-link" data-i18n="nav.solutions">Solutions</a>
+    <a href="technologie.html" class="nav__mobile-link" data-i18n="nav.technology">Technology</a>
+    <a href="about.html" class="nav__mobile-link" data-i18n="nav.about">About</a>
+    <a href="contact.html" class="nav__mobile-link" data-i18n="nav.contact">Contact</a>
+    <a href="contact.html" class="btn btn--primary-lg nav__mobile-link" style="margin-top:1rem;">
+      <span data-i18n="nav.cta">Request Intervention</span> <span class="btn__arrow">→</span>
+    </a>
+  </div>
+
+  <main>
+
+    <!-- ========================================
+         HERO
+         ======================================== -->
+    <section class="hero" id="hero">
+      <!-- Background video -->
+      <div class="hero__video-wrapper">
+        <video class="hero__video" autoplay muted loop playsinline preload="auto">
+          <source src="Photo et Vidéos Homepage/section 1 bannière .mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <!-- Overlays -->
+      <div class="hero__overlay"></div>
+      <div class="hero__grid-overlay"></div>
+
+      <!-- Glow -->
+      <div class="glow glow--tr"></div>
+
+      <!-- Content -->
+      <div class="hero__inner">
+        <div class="hero__content">
+          <!-- Badge -->
+          <div class="hero__badge">
+            <span class="hero__badge-dot"></span>
+            <span class="hero__badge-text" data-i18n="hero.badge">Swiss-based &middot; International deployment</span>
+          </div>
+
+          <!-- Title -->
+          <h1 class="hero__title">
+            <span class="hero__title-line hero__title-line--dim" data-i18n="hero.line1">We manage</span>
+            <span class="hero__title-line hero__title-line--white" data-i18n="hero.line2">hail damage</span>
+            <span class="hero__title-line hero__title-line--accent" data-i18n="hero.line3">at scale.</span>
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="hero__subtitle" data-i18n="hero.subtitle">
+            From assessment to full repair, we deploy teams, infrastructure and technology worldwide — anywhere, within 24–72 hours.
+          </p>
+
+          <!-- CTAs -->
+          <div class="hero__ctas">
+            <a href="contact.html" class="btn btn--primary-lg">
+              <span data-i18n="nav.cta">Request Intervention</span> <span class="btn__arrow">→</span>
+            </a>
+            <a href="contact.html#partner" class="btn btn--ghost-lg" data-i18n="hero.cta2">
+              Become a partner
+            </a>
+          </div>
+
+          <!-- Proof items -->
+          <div class="hero__proofs">
+            <div class="hero__proof-item">
+              <span class="hero__proof-value">400'000<em>+</em></span>
+              <span class="hero__proof-label" data-i18n="hero.proof.vehicles">Vehicles repaired</span>
+            </div>
+            <div class="hero__proof-sep"></div>
+            <div class="hero__proof-item">
+              <span class="hero__proof-value">30<em>+</em></span>
+              <span class="hero__proof-label" data-i18n="hero.proof.years">Years of expertise</span>
+            </div>
+            <div class="hero__proof-sep"></div>
+            <div class="hero__proof-item">
+              <span class="hero__proof-value">24–72h</span>
+              <span class="hero__proof-label" data-i18n="hero.proof.deployment">Rapid deployment</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right panel — live dashboard visual -->
+        <div class="hero__visual">
+          <div class="hero__visual-card">
+            <div class="hero__visual-scan"></div>
+
+            <!-- Header -->
+            <div class="hero__visual-header">
+              <div class="hero__visual-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18"/>
+                </svg>
+              </div>
+              <div>
+                <div class="hero__visual-title" data-i18n="hero.visual.title">Active Operation</div>
+                <div class="hero__visual-sub" data-i18n="hero.visual.sub">Central Europe · In progress</div>
+              </div>
+            </div>
+
+            <!-- Progress bars -->
+            <div class="hero__visual-stats">
+              <div class="hero__visual-stat">
+                <div class="hero__visual-stat-header">
+                  <span class="hero__visual-stat-label" data-i18n="hero.visual.assess">Assessment</span>
+                  <span class="hero__visual-stat-val">100%</span>
+                </div>
+                <div class="hero__visual-bar-track">
+                  <div class="hero__visual-bar-fill" style="--w: 100%;" data-w="100%"></div>
+                </div>
+              </div>
+              <div class="hero__visual-stat">
+                <div class="hero__visual-stat-header">
+                  <span class="hero__visual-stat-label" data-i18n="hero.visual.repair">Repair</span>
+                  <span class="hero__visual-stat-val">78%</span>
+                </div>
+                <div class="hero__visual-bar-track">
+                  <div class="hero__visual-bar-fill" style="--w: 78%;" data-w="78%"></div>
+                </div>
+              </div>
+              <div class="hero__visual-stat">
+                <div class="hero__visual-stat-header">
+                  <span class="hero__visual-stat-label" data-i18n="hero.visual.delivery">Delivery</span>
+                  <span class="hero__visual-stat-val">41%</span>
+                </div>
+                <div class="hero__visual-bar-track">
+                  <div class="hero__visual-bar-fill" style="--w: 41%;" data-w="41%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Status badge -->
+            <div class="hero__visual-badge">
+              <div class="hero__visual-badge-dot"></div>
+              <span class="hero__visual-badge-text" data-i18n="hero.visual.badge">On schedule — 3'200 vehicles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="hero__scroll" aria-hidden="true">
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         PROOF BAR
+         ======================================== -->
+    <section class="proof-bar" aria-label="Key metrics">
+      <div class="proof-bar__inner">
+        <div class="proof-bar__item">
+          <span class="proof-bar__value">400'000<em>+</em></span>
+          <span class="proof-bar__label" data-i18n="proof.vehicles">Vehicles repaired</span>
+        </div>
+        <div class="proof-bar__sep"></div>
+        <div class="proof-bar__item">
+          <span class="proof-bar__value">30<em>+</em></span>
+          <span class="proof-bar__label" data-i18n="proof.years">Years of expertise</span>
+        </div>
+        <div class="proof-bar__sep"></div>
+        <div class="proof-bar__item">
+          <span class="proof-bar__value">24–72h</span>
+          <span class="proof-bar__label" data-i18n="proof.deployment">Deployment time</span>
+        </div>
+        <div class="proof-bar__sep"></div>
+        <div class="proof-bar__item">
+          <span class="proof-bar__value">Europe<em> &amp;</em></span>
+          <span class="proof-bar__label" data-i18n="proof.beyond">Beyond</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         PROBLEM
+         ======================================== -->
+    <section class="problem section-pad" id="problem">
+      <div class="glow glow--bl"></div>
+
+      <div class="problem__inner">
+        <!-- Image -->
+        <div class="problem__image-wrapper" data-reveal>
+          <img
+            src="Photo et Vidéos Homepage/section 2 chaos.webp"
+            alt="Hail damage — mass vehicle damage event"
+            class="problem__image"
+            loading="lazy"
+          >
+          <div class="problem__image-overlay"></div>
+          <div class="problem__image-label">
+            <span class="problem__image-label-dot"></span>
+            <span class="problem__image-label-text" data-i18n="problem.img_label">Hail event — thousands of vehicles</span>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="problem__content">
+          <div class="eyebrow eyebrow--dark" data-reveal data-i18n="problem.eyebrow">The challenge</div>
+          <h2 class="section-title problem__title" data-reveal data-i18n="problem.title">
+            When hail strikes,<br>everything stops.
+          </h2>
+
+          <ul class="problem__bullets" data-stagger>
+            <li class="problem__bullet">
+              <span class="problem__bullet-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+              </span>
+              <span class="problem__bullet-text" data-i18n="problem.bullet1">Thousands of damaged vehicles overnight, across multiple sites</span>
+            </li>
+            <li class="problem__bullet">
+              <span class="problem__bullet-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+              </span>
+              <span class="problem__bullet-text" data-i18n="problem.bullet2">Intense insurance pressure and costly delays in processing</span>
+            </li>
+            <li class="problem__bullet">
+              <span class="problem__bullet-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+              </span>
+              <span class="problem__bullet-text" data-i18n="problem.bullet3">Logistical chaos — no infrastructure, no coordination</span>
+            </li>
+            <li class="problem__bullet">
+              <span class="problem__bullet-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+              </span>
+              <span class="problem__bullet-text" data-i18n="problem.bullet4">High repair costs and prolonged production downtime</span>
+            </li>
+          </ul>
+
+          <div class="problem__punchline" data-reveal>
+            <p data-i18n="problem.punchline">Without a structured response, costs explode and operations collapse. Every hour counts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         SOLUTION
+         ======================================== -->
+    <section class="solution section-pad" id="solution">
+      <div class="solution__inner">
+        <!-- Content -->
+        <div class="solution__content">
+          <div class="eyebrow eyebrow--light" data-reveal data-i18n="solution.eyebrow">Our approach</div>
+          <h2 class="section-title solution__title" data-reveal data-i18n="solution.title">
+            We take full control — from chaos to resolution.
+          </h2>
+
+          <div class="solution__steps">
+            <div class="solution__step">
+              <span class="solution__step-num">01</span>
+              <div class="solution__step-body">
+                <div class="solution__step-title" data-i18n="solution.step1.title">Rapid Deployment</div>
+                <p class="solution__step-text" data-i18n="solution.step1.text">Our teams are on the ground within 24–72 hours, anywhere in the world. No delay, no excuses.</p>
+              </div>
+            </div>
+            <div class="solution__step">
+              <span class="solution__step-num">02</span>
+              <div class="solution__step-body">
+                <div class="solution__step-title" data-i18n="solution.step2.title">Infrastructure Setup</div>
+                <p class="solution__step-text" data-i18n="solution.step2.text">We deploy complete temporary repair hubs — tents, equipment, logistics — fully operational within days.</p>
+              </div>
+            </div>
+            <div class="solution__step">
+              <span class="solution__step-num">03</span>
+              <div class="solution__step-body">
+                <div class="solution__step-title" data-i18n="solution.step3.title">Mass Repair Execution</div>
+                <p class="solution__step-text" data-i18n="solution.step3.text">PDR, smart repair and paint restoration at scale — hundreds to thousands of vehicles per week.</p>
+              </div>
+            </div>
+            <div class="solution__step">
+              <span class="solution__step-num">04</span>
+              <div class="solution__step-body">
+                <div class="solution__step-title" data-i18n="solution.step4.title">Digital Assessment</div>
+                <p class="solution__step-text" data-i18n="solution.step4.text">Advanced scanning and digital workflows provide real-time data for insurance validation and cost accuracy.</p>
+              </div>
+            </div>
+            <div class="solution__step">
+              <span class="solution__step-num">05</span>
+              <div class="solution__step-body">
+                <div class="solution__step-title" data-i18n="solution.step5.title">Full Project Management</div>
+                <p class="solution__step-text" data-i18n="solution.step5.text">One dedicated project manager oversees everything — from first assessment to final delivery. No gaps.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual -->
+        <div class="solution__visual" data-reveal>
+          <div class="solution__image-wrapper">
+            <img
+              src="Photo et Vidéos Homepage/fleet managers.jpg"
+              alt="HPS operational team — fleet management"
+              class="solution__image"
+              loading="lazy"
+            >
+          </div>
+          <div class="solution__badge-row">
+            <div class="solution__badge">
+              <svg class="solution__badge-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/>
+              </svg>
+              <span class="solution__badge-text" data-i18n="solution.badge1">Swiss precision</span>
+            </div>
+            <div class="solution__badge">
+              <svg class="solution__badge-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+              <span class="solution__badge-text" data-i18n="solution.badge2">International reach</span>
+            </div>
+            <div class="solution__badge">
+              <svg class="solution__badge-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+              <span class="solution__badge-text" data-i18n="solution.badge3">24–72h ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         SERVICES
+         ======================================== -->
+    <section class="services section-pad" id="services">
+      <div class="glow glow--tr"></div>
+
+      <div class="services__inner">
+        <div class="services__header" data-reveal>
+          <div class="eyebrow eyebrow--dark" data-i18n="services.eyebrow">What we deliver</div>
+          <h2 class="section-title services__title" data-i18n="services.title">A complete ecosystem of solutions.</h2>
+          <p class="services__subtitle" data-i18n="services.subtitle">Every component of a large-scale hail response, coordinated by a single partner.</p>
+        </div>
+
+        <div class="services__grid">
+          <!-- Core -->
+          <div class="service-card">
+            <div class="service-card__category" data-i18n="services.cat1">Core</div>
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title" data-i18n="services.card1.title">Damage Repair</h3>
+            <ul class="service-card__items" role="list">
+              <li class="service-card__item" data-i18n="services.card1.item1">PDR — Paintless Dent Repair</li>
+              <li class="service-card__item" data-i18n="services.card1.item2">Smart Repair &amp; paint restoration</li>
+              <li class="service-card__item" data-i18n="services.card1.item3">Large-scale vehicle processing</li>
+              <li class="service-card__item" data-i18n="services.card1.item4">Up to 50% cost savings vs. traditional</li>
+            </ul>
+          </div>
+
+          <!-- Operational -->
+          <div class="service-card">
+            <div class="service-card__category" data-i18n="services.cat2">Operational</div>
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title" data-i18n="services.card2.title">Infrastructure &amp; Logistics</h3>
+            <ul class="service-card__items" role="list">
+              <li class="service-card__item" data-i18n="services.card2.item1">Skilled automotive technicians</li>
+              <li class="service-card__item" data-i18n="services.card2.item2">Temporary repair hubs deployed on-site</li>
+              <li class="service-card__item" data-i18n="services.card2.item3">On-site logistics management</li>
+              <li class="service-card__item" data-i18n="services.card2.item4">Full operational setup in 72h</li>
+            </ul>
+          </div>
+
+          <!-- Technology -->
+          <div class="service-card">
+            <div class="service-card__category" data-i18n="services.cat3">Technology</div>
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title" data-i18n="services.card3.title">Digital Assessment</h3>
+            <ul class="service-card__items" role="list">
+              <li class="service-card__item" data-i18n="services.card3.item1">Automated damage scanning systems</li>
+              <li class="service-card__item" data-i18n="services.card3.item2">Digital workflows &amp; real-time data</li>
+              <li class="service-card__item" data-i18n="services.card3.item3">Faster insurance validation</li>
+              <li class="service-card__item" data-i18n="services.card3.item4">Accurate cost estimation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         CLIENT TYPES
+         ======================================== -->
+    <section class="clients section-pad" id="clients">
+      <div class="clients__inner">
+        <div class="clients__header">
+          <div class="eyebrow eyebrow--light" data-reveal data-i18n="clients.eyebrow">Who we serve</div>
+          <h2 class="section-title" style="color:var(--g700);" data-reveal data-i18n="clients.title">
+            Tailored solutions for every stakeholder.
+          </h2>
+        </div>
+
+        <div class="clients__grid">
+          <!-- Insurance -->
+          <div class="client-card">
+            <img
+              src="Photo et Vidéos Homepage/insurancecompanies.jpg"
+              alt="Insurance companies"
+              class="client-card__image"
+              loading="lazy"
+            >
+            <div class="client-card__overlay"></div>
+            <div class="client-card__content">
+              <span class="client-card__tag" data-i18n="clients.c1.tag">Insurance</span>
+              <h3 class="client-card__title" data-i18n="clients.c1.title">Insurance Companies</h3>
+              <p class="client-card__desc" data-i18n="clients.c1.desc">Reduce claim costs, accelerate processing and improve customer satisfaction with structured hail response.</p>
+            </div>
+          </div>
+
+          <!-- OEM -->
+          <div class="client-card">
+            <img
+              src="Photo et Vidéos Homepage/manufectures car.jpg"
+              alt="OEM & manufacturers"
+              class="client-card__image"
+              loading="lazy"
+            >
+            <div class="client-card__overlay"></div>
+            <div class="client-card__content">
+              <span class="client-card__tag" data-i18n="clients.c2.tag">OEM</span>
+              <h3 class="client-card__title" data-i18n="clients.c2.title">OEM &amp; Manufacturers</h3>
+              <p class="client-card__desc" data-i18n="clients.c2.desc">Protect production timelines and vehicle quality during hail events — zero production delay guaranteed.</p>
+            </div>
+          </div>
+
+          <!-- Fleet -->
+          <div class="client-card">
+            <img
+              src="Photo et Vidéos Homepage/fleet managers.jpg"
+              alt="Fleet managers"
+              class="client-card__image"
+              loading="lazy"
+            >
+            <div class="client-card__overlay"></div>
+            <div class="client-card__content">
+              <span class="client-card__tag" data-i18n="clients.c3.tag">Fleet</span>
+              <h3 class="client-card__title" data-i18n="clients.c3.title">Fleet Managers</h3>
+              <p class="client-card__desc" data-i18n="clients.c3.desc">Minimize downtime across large fleets. Fast turnaround, coordinated logistics and full reporting.</p>
+            </div>
+          </div>
+
+          <!-- Logistics -->
+          <div class="client-card">
+            <img
+              src="Photo et Vidéos Homepage/logistics operators.jpg"
+              alt="Logistics operators"
+              class="client-card__image"
+              loading="lazy"
+            >
+            <div class="client-card__overlay"></div>
+            <div class="client-card__content">
+              <span class="client-card__tag" data-i18n="clients.c4.tag">Logistics</span>
+              <h3 class="client-card__title" data-i18n="clients.c4.title">Logistics Operators</h3>
+              <p class="client-card__desc" data-i18n="clients.c4.desc">Ensure continuity in high-volume operations. We adapt to your workflows and maintain delivery timelines.</p>
+            </div>
+          </div>
+
+          <!-- Dealerships -->
+          <div class="client-card">
+            <img
+              src="Photo et Vidéos Homepage/Dealerships & body shops.jpg"
+              alt="Dealerships and body shops"
+              class="client-card__image"
+              loading="lazy"
+            >
+            <div class="client-card__overlay"></div>
+            <div class="client-card__content">
+              <span class="client-card__tag" data-i18n="clients.c5.tag">Dealerships</span>
+              <h3 class="client-card__title" data-i18n="clients.c5.title">Dealerships &amp; Body Shops</h3>
+              <p class="client-card__desc" data-i18n="clients.c5.desc">Scale your repair capacity instantly. We bring the technicians, the tools and the process expertise.</p>
+            </div>
+          </div>
+
+          <!-- Leasing -->
+          <div class="client-card">
+            <img
+              src="Photo et Vidéos Homepage/leasingcompanies.jpg"
+              alt="Leasing companies"
+              class="client-card__image"
+              loading="lazy"
+            >
+            <div class="client-card__overlay"></div>
+            <div class="client-card__content">
+              <span class="client-card__tag" data-i18n="clients.c6.tag">Leasing</span>
+              <h3 class="client-card__title" data-i18n="clients.c6.title">Leasing Companies</h3>
+              <p class="client-card__desc" data-i18n="clients.c6.desc">Protect residual values and reduce exposure to hail damage with rapid, certified repair programs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         CASE STUDIES
+         ======================================== -->
+    <section class="cases section-pad" id="cases">
+      <div class="glow glow--bl"></div>
+
+      <div class="cases__inner">
+        <div class="cases__header">
+          <div>
+            <div class="eyebrow eyebrow--dark" data-reveal data-i18n="cases.eyebrow">Track record</div>
+            <h2 class="section-title cases__title" data-reveal data-i18n="cases.title">
+              Proven results in<br>real-world operations.
+            </h2>
+          </div>
+          <a href="solutions.html" class="btn btn--ghost">
+            <span data-i18n="cases.btn">View all solutions</span> <span class="btn__arrow">→</span>
+          </a>
+        </div>
+
+        <div class="cases__grid">
+          <!-- Case 1 -->
+          <div class="case-card">
+            <div class="case-card__country">Germany</div>
+            <div class="case-card__client">Volkswagen Group</div>
+            <div class="case-card__stat">20'<em>000</em></div>
+            <div class="case-card__vehicles" data-i18n="cases.vehicles">Vehicles</div>
+            <div class="case-card__timeline">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+              <span class="case-card__timeline-text">3 months</span>
+            </div>
+          </div>
+
+          <!-- Case 2 -->
+          <div class="case-card">
+            <div class="case-card__country">France</div>
+            <div class="case-card__client">Suzuki &amp; Peugeot</div>
+            <div class="case-card__stat">7'<em>500</em></div>
+            <div class="case-card__vehicles" data-i18n="cases.vehicles">Vehicles</div>
+            <div class="case-card__timeline">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+              <span class="case-card__timeline-text">Zero production delay</span>
+            </div>
+          </div>
+
+          <!-- Case 3 -->
+          <div class="case-card">
+            <div class="case-card__country">Argentina</div>
+            <div class="case-card__client">Volkswagen</div>
+            <div class="case-card__stat">3'<em>000</em></div>
+            <div class="case-card__vehicles" data-i18n="cases.vehicles">Vehicles</div>
+            <div class="case-card__timeline">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+              <span class="case-card__timeline-text">1.5 months</span>
+            </div>
+          </div>
+
+          <!-- Case 4 -->
+          <div class="case-card">
+            <div class="case-card__country">Italy</div>
+            <div class="case-card__client">Peugeot</div>
+            <div class="case-card__stat">3'<em>000</em></div>
+            <div class="case-card__vehicles" data-i18n="cases.vehicles">Vehicles</div>
+            <div class="case-card__timeline">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+              <span class="case-card__timeline-text">1 month</span>
+            </div>
+          </div>
+
+          <!-- Case 5 -->
+          <div class="case-card">
+            <div class="case-card__country">Croatia</div>
+            <div class="case-card__client">Multi-client</div>
+            <div class="case-card__stat">3'<em>500</em></div>
+            <div class="case-card__vehicles" data-i18n="cases.vehicles">Vehicles</div>
+            <div class="case-card__timeline">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+              <span class="case-card__timeline-text">2 months</span>
+            </div>
+          </div>
+
+          <!-- Case 6 -->
+          <div class="case-card">
+            <div class="case-card__country">Algeria</div>
+            <div class="case-card__client">Volkswagen</div>
+            <div class="case-card__stat">2'<em>000</em></div>
+            <div class="case-card__vehicles" data-i18n="cases.vehicles">Vehicles</div>
+            <div class="case-card__timeline">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+              <span class="case-card__timeline-text">2 months</span>
+            </div>
+          </div>
+
+          <!-- Case 7 -->
+          <div class="case-card">
+            <div class="case-card__country">France</div>
+            <div class="case-card__client">OEM — Bordeaux</div>
+            <div class="case-card__stat">2'<em>500</em></div>
+            <div class="case-card__vehicles">Vehicles · Paint damage</div>
+            <div class="case-card__timeline">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+              <span class="case-card__timeline-text">1 year 3 months</span>
+            </div>
+          </div>
+
+          <!-- Case 8 -->
+          <div class="case-card">
+            <div class="case-card__country">France</div>
+            <div class="case-card__client">OEM — Strategic</div>
+            <div class="case-card__stat">1'<em>200</em></div>
+            <div class="case-card__vehicles" data-i18n="cases.vehicles">Vehicles</div>
+            <div class="case-card__timeline">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+              <span class="case-card__timeline-text">35% cost reduction</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         STATS
+         ======================================== -->
+    <section class="stats-section" aria-label="HPS key figures">
+      <div class="stats-section__inner">
+        <div class="stat-item">
+          <div class="stat-item__number" data-target="400000" data-suffix="+" aria-label="400,000+ vehicles repaired">
+            400'000<em>+</em>
+          </div>
+          <div class="stat-item__label" data-i18n="proof.vehicles">Vehicles repaired</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__number" data-target="30" data-suffix="+" aria-label="30+ years of expertise">
+            30<em>+</em>
+          </div>
+          <div class="stat-item__label" data-i18n="proof.years">Years of expertise</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__number" aria-label="24 to 72 hours deployment">
+            24–72h
+          </div>
+          <div class="stat-item__label" data-i18n="hero.proof.deployment">Rapid deployment</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__number" aria-label="Operations in Europe and beyond">
+            6+
+          </div>
+          <div class="stat-item__label" data-i18n="stats.countries">Countries served</div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         TECHNOLOGY PREVIEW
+         ======================================== -->
+    <section class="tech-preview section-pad" id="technology">
+      <div class="tech-preview__inner">
+        <!-- Content -->
+        <div class="tech-preview__content">
+          <div class="eyebrow eyebrow--light" data-reveal data-i18n="tech.eyebrow_prev">Technology</div>
+          <h2 class="section-title tech-preview__title" data-reveal data-i18n="tech.prev.title">
+            Data-driven damage assessment.
+          </h2>
+          <p class="tech-preview__text" data-reveal data-i18n="tech.prev.text">
+            Our scanning solutions transform how hail damage is evaluated, processed and optimized — delivering standardized, real-time data that accelerates every step of the repair workflow.
+          </p>
+
+          <div class="tech-preview__benefits" data-stagger>
+            <div class="tech-preview__benefit">
+              <div class="tech-preview__benefit-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                </svg>
+              </div>
+              <span class="tech-preview__benefit-text" data-i18n="tech.prev.b1">Faster insurance validation — up to 50% less processing time</span>
+            </div>
+            <div class="tech-preview__benefit">
+              <div class="tech-preview__benefit-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+                </svg>
+              </div>
+              <span class="tech-preview__benefit-text" data-i18n="tech.prev.b2">Accurate cost estimation — standardized, reproducible data</span>
+            </div>
+            <div class="tech-preview__benefit">
+              <div class="tech-preview__benefit-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                </svg>
+              </div>
+              <span class="tech-preview__benefit-text" data-i18n="tech.prev.b3">Optimized repair workflows — real-time operational data</span>
+            </div>
+          </div>
+
+          <a href="technologie.html" class="btn btn--outline">
+            <span data-i18n="tech.prev.cta">Discover our technology</span> <span class="btn__arrow">→</span>
+          </a>
+        </div>
+
+        <!-- Video -->
+        <div class="tech-preview__visual" data-reveal>
+          <div class="tech-preview__video-wrapper">
+            <video class="tech-preview__video" autoplay muted loop playsinline>
+              <source src="Photo et Vidéos Homepage/section technologie.mp4" type="video/mp4">
+            </video>
+            <div class="tech-preview__video-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         WHY HPS
+         ======================================== -->
+    <section class="why-hps section-pad" id="why-hps">
+      <div class="glow glow--tr"></div>
+
+      <div class="why-hps__inner">
+        <div class="why-hps__header" data-reveal>
+          <div class="eyebrow eyebrow--dark" data-i18n="why.eyebrow">Why HPS</div>
+          <h2 class="section-title why-hps__title" data-i18n="why.title">Why HPS stands apart.</h2>
+        </div>
+
+        <div class="why-hps__grid">
+          <div class="why-card">
+            <div class="why-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3 class="why-card__title" data-i18n="why.c1.title">Swiss-based reliability</h3>
+            <p class="why-card__text" data-i18n="why.c1.text">Incorporated in Geneva. Swiss standards of quality, precision and accountability applied to every operation worldwide.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <h3 class="why-card__title" data-i18n="why.c2.title">International deployment</h3>
+            <p class="why-card__text" data-i18n="why.c2.text">Proven operations across Europe and beyond. We deploy wherever you need us — with local expertise and global standards.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="why-card__title" data-i18n="why.c3.title">One partner for the entire process</h3>
+            <p class="why-card__text" data-i18n="why.c3.text">Assessment, deployment, repair, logistics — all under one roof. No handoffs, no finger-pointing, total accountability.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+              </svg>
+            </div>
+            <h3 class="why-card__title" data-i18n="why.c4.title">Data-driven approach</h3>
+            <p class="why-card__text" data-i18n="why.c4.text">Every decision backed by real-time data. Scanning, reporting and digital workflows that improve accuracy and reduce costs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         BEFORE / AFTER
+         ======================================== -->
+    <section class="before-after section-pad" id="before-after">
+      <div class="before-after__inner">
+        <div class="before-after__header" data-reveal>
+          <div class="eyebrow eyebrow--light" data-i18n="ba.eyebrow">PDR Results</div>
+          <h2 class="section-title" data-i18n="ba.title">The HPS difference.</h2>
+          <p style="font-size:0.95rem;color:var(--g500);margin-top:1rem;line-height:1.7;" data-i18n="ba.text">
+            Paintless Dent Repair restores vehicles to their original condition — no repainting, no compromise on quality.
+          </p>
+        </div>
+
+        <div class="ba-slider" data-reveal>
+          <!-- After image — bottom layer -->
+          <img
+            src="Photo et Vidéos Homepage/section 6 après.png"
+            alt="Vehicle after PDR repair — restored condition"
+            class="ba-slider__img ba-slider__img--after"
+            loading="lazy"
+            draggable="false"
+          >
+          <!-- Before image — top layer, clipped by JS -->
+          <img
+            src="Photo et Vidéos Homepage/section6g avant.jpg"
+            alt="Vehicle before PDR repair — hail damage"
+            class="ba-slider__img ba-slider__img--before"
+            loading="lazy"
+            draggable="false"
+          >
+          <!-- Divider -->
+          <div class="ba-slider__divider">
+            <div class="ba-slider__handle">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                <path d="M7 11L2 11M2 11L5.5 7.5M2 11L5.5 14.5" stroke="#1352C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M15 11L20 11M20 11L16.5 7.5M20 11L16.5 14.5" stroke="#1352C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <!-- Labels -->
+          <span class="ba-slider__label ba-slider__label--before" data-i18n="ba.label_before">Before</span>
+          <span class="ba-slider__label ba-slider__label--after" data-i18n="ba.label_after">After PDR</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         CTA FINAL
+         ======================================== -->
+    <section class="cta-final section-pad" id="cta">
+      <div class="glow glow--tr"></div>
+      <div class="glow glow--bl"></div>
+
+      <div class="cta-final__inner">
+        <div class="eyebrow eyebrow--dark cta-final__eyebrow" data-reveal data-i18n="cta.eyebrow">Get started</div>
+        <h2 class="section-title cta-final__title" data-reveal data-i18n="cta.title">
+          Ready to handle your next hail event?
+        </h2>
+        <p class="cta-final__text" data-reveal data-i18n="cta.text">
+          Let's deploy a solution tailored to your operations. Our team responds within 24 hours.
+        </p>
+        <div class="cta-final__actions" data-reveal>
+          <a href="contact.html" class="btn btn--primary-lg">
+            <span data-i18n="nav.cta">Request Intervention</span> <span class="btn__arrow">→</span>
+          </a>
+          <a href="contact.html#schedule" class="btn btn--ghost-lg" data-i18n="cta.ghost">
+            Schedule a call
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ========================================
+       FOOTER
+       ======================================== -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <div class="footer__grid">
+        <!-- Brand -->
+        <div>
+          <a href="index.html" class="footer__brand" aria-label="HPS Home">
+            <img src="HPS-logo-blanc-transparent.png" alt="HPS — Hail Professional Solutions" width="100" height="30">
+          </a>
+          <p class="footer__tagline" data-i18n="footer.tagline">
+            Large-scale hail damage management. Swiss-based. Deployed worldwide within 24–72 hours.
+          </p>
+          <div class="footer__social">
+            <!-- LinkedIn -->
+            <a href="#" class="footer__social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Solutions -->
+        <div>
+          <div class="footer__col-title" data-i18n="footer.solutions">Solutions</div>
+          <nav class="footer__links" aria-label="Solutions navigation">
+            <a href="solutions.html" class="footer__link" data-i18n="footer.link.hail">Hail Damage Management</a>
+            <a href="solutions.html#repair" class="footer__link" data-i18n="footer.link.pdr">PDR &amp; Smart Repair</a>
+            <a href="solutions.html#operational" class="footer__link" data-i18n="footer.link.op">Operational Support</a>
+            <a href="technologie.html" class="footer__link" data-i18n="footer.link.digital">Digital Assessment</a>
+          </nav>
+        </div>
+
+        <!-- Company -->
+        <div>
+          <div class="footer__col-title" data-i18n="footer.company">Company</div>
+          <nav class="footer__links" aria-label="Company navigation">
+            <a href="about.html" class="footer__link" data-i18n="footer.link.about">About HPS</a>
+            <a href="about.html#mission" class="footer__link" data-i18n="footer.link.mission">Our Mission</a>
+            <a href="about.html#team" class="footer__link" data-i18n="footer.link.team">Team</a>
+            <a href="contact.html" class="footer__link" data-i18n="footer.link.contact">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <div class="footer__col-title" data-i18n="footer.contact">Contact</div>
+          <div class="footer__links">
+            <span class="footer__link">Geneva, Switzerland</span>
+            <a href="mailto:contact@hps-solutions.ch" class="footer__link">contact@hps-solutions.ch</a>
+            <a href="contact.html" class="btn btn--primary" style="margin-top:0.75rem;display:inline-flex;">
+              <span data-i18n="nav.cta">Request Intervention</span> <span class="btn__arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="footer__bottom">
+        <p class="footer__copy" data-i18n="footer.copy">
+          &copy; 2025 HPS — Hail Professional Solutions SA. Geneva, Switzerland. All rights reserved.
+        </p>
+        <div class="footer__legal">
+          <a href="#" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="#" data-i18n="footer.terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ========================================
+       SCRIPTS
+       ======================================== -->
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Lenis -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <!-- CountUp -->
+  <script src="https://cdn.jsdelivr.net/npm/countup.js@2.8.0/dist/countUp.umd.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/i18n.js"></script>
+  <script src="js/global.js" defer></script>
+  <script src="js/index.js" defer></script>
+
+</body>
+</html>
